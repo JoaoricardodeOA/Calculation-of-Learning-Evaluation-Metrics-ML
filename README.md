@@ -16,3 +16,5 @@ F1-Score: Harmonic mean of precision and recall for each class, balancing both m
 
 ### Visualization
 Included is a Jupyter Notebook (.ipynb) that covers all the code and explanations step-by-step.
+
+Colab link: https://colab.research.google.com/drive/1AiDO-_90hxE87FQTULlnJ6rDdQT-Bnyk?usp=sharing
